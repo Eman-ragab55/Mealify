@@ -1,0 +1,56 @@
+
+@media (max-width: 768px) {
+    .images {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .chef1 {
+      width: 90%;
+      margin-bottom: 20px;
+    }
+  
+    .chefs-container .text h2 {
+      font-size: 22px;
+      text-align: center;
+    }
+  }
+
+  @media (min-width: 769px) and (max-width: 1024px) {
+    .images {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      justify-items: center;
+    }
+  
+    .chef1 {
+      width: 90%;
+    }
+  
+    .chefs-container .text h2 {
+      font-size: 26px;
+      text-align: center;
+    }
+  }
+  
+  /* اللابتوب والديسكتوب (أكبر من 1024px) */
+  @media (min-width: 1025px) {
+    .images {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+      justify-items: center;
+    }
+  
+    .chef1 {
+      width: 300px;
+    }
+  
+    .chefs-container .text h2 {
+      font-size: 32px;
+      text-align: center;
+    }
+  }
+  
